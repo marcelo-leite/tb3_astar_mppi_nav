@@ -1,0 +1,17 @@
+repositories:
+  turtlebot3:
+    type: git
+    url: https://github.com/ROBOTIS-GIT/turtlebot3.git
+    version: a7dd05ae176f3f3778b0a36f7065dc9655b050e3
+  turtlebot3_simulations:
+    type: git
+    url: https://github.com/ROBOTIS-GIT/turtlebot3_simulations.git
+    version: d16cdbe7ecd601ccad48f87f77b6d89079ec5ac1
+  turtlebot3_msgs:
+    type: git
+    url: https://github.com/ROBOTIS-GIT/turtlebot3_msgs.git
+    version: 2e8f63d27613855efd47581b6732567cb7d694c6
+  DynamixelSDK:
+    type: git
+    url: https://github.com/ROBOTIS-GIT/DynamixelSDK.git
+    version: bd0c2e810ae4761ef9175e770b99493202982225
